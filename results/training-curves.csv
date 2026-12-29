@@ -1,0 +1,307 @@
+arm,component,start_update,end_update,median_loss,source_id,derivation
+A,source_loss,1,25,0.10582931339740753,log_a,median of logged classification-plus-regression loss
+A,source_loss,26,50,0.15024817921221256,log_a,median of logged classification-plus-regression loss
+A,source_loss,51,75,0.19194422289729118,log_a,median of logged classification-plus-regression loss
+A,source_loss,76,100,0.10901634395122528,log_a,median of logged classification-plus-regression loss
+A,source_loss,101,125,0.21754511445760727,log_a,median of logged classification-plus-regression loss
+A,source_loss,126,150,0.2444668412208557,log_a,median of logged classification-plus-regression loss
+A,source_loss,151,175,0.23493913188576698,log_a,median of logged classification-plus-regression loss
+A,source_loss,176,200,0.27949171140789986,log_a,median of logged classification-plus-regression loss
+A,source_loss,201,225,0.15459829196333885,log_a,median of logged classification-plus-regression loss
+A,source_loss,226,250,0.15059345960617065,log_a,median of logged classification-plus-regression loss
+A,source_loss,251,275,0.14699560776352882,log_a,median of logged classification-plus-regression loss
+A,source_loss,276,300,0.16080069169402122,log_a,median of logged classification-plus-regression loss
+A,source_loss,301,325,0.16850769147276878,log_a,median of logged classification-plus-regression loss
+A,source_loss,326,350,0.16501472890377045,log_a,median of logged classification-plus-regression loss
+A,source_loss,351,375,0.1501613911241293,log_a,median of logged classification-plus-regression loss
+A,source_loss,376,400,0.11723268404603004,log_a,median of logged classification-plus-regression loss
+A,source_loss,401,425,0.11379863321781158,log_a,median of logged classification-plus-regression loss
+A,source_loss,426,450,0.13972998969256878,log_a,median of logged classification-plus-regression loss
+A,source_loss,451,475,0.1055583618581295,log_a,median of logged classification-plus-regression loss
+A,source_loss,476,500,0.14125228906050324,log_a,median of logged classification-plus-regression loss
+B,source_loss,1,25,0.1044914461672306,log_b,median of logged classification-plus-regression loss
+B,target_loss,1,25,0.011201883666217327,log_b,median of logged classification-plus-regression loss
+B,source_loss,26,50,0.1688014753162861,log_b,median of logged classification-plus-regression loss
+B,target_loss,26,50,0.022752056014724076,log_b,median of logged classification-plus-regression loss
+B,source_loss,51,75,0.16575981676578522,log_b,median of logged classification-plus-regression loss
+B,target_loss,51,75,0.024632916785776615,log_b,median of logged classification-plus-regression loss
+B,source_loss,76,100,0.1328478455543518,log_b,median of logged classification-plus-regression loss
+B,target_loss,76,100,0.006814544554799795,log_b,median of logged classification-plus-regression loss
+B,source_loss,101,125,0.20671644061803818,log_b,median of logged classification-plus-regression loss
+B,target_loss,101,125,0.02817509090527892,log_b,median of logged classification-plus-regression loss
+B,source_loss,126,150,0.1994460579007864,log_b,median of logged classification-plus-regression loss
+B,target_loss,126,150,0.02481942158192396,log_b,median of logged classification-plus-regression loss
+B,source_loss,151,175,0.22905002534389496,log_b,median of logged classification-plus-regression loss
+B,target_loss,151,175,0.027225732803344727,log_b,median of logged classification-plus-regression loss
+B,source_loss,176,200,0.27020444720983505,log_b,median of logged classification-plus-regression loss
+B,target_loss,176,200,0.008028351701796055,log_b,median of logged classification-plus-regression loss
+B,source_loss,201,225,0.10987458936870098,log_b,median of logged classification-plus-regression loss
+B,target_loss,201,225,0.036989650689065456,log_b,median of logged classification-plus-regression loss
+B,source_loss,226,250,0.16567011177539825,log_b,median of logged classification-plus-regression loss
+B,target_loss,226,250,0.02243495313450694,log_b,median of logged classification-plus-regression loss
+B,source_loss,251,275,0.1642615981400013,log_b,median of logged classification-plus-regression loss
+B,target_loss,251,275,0.01715974509716034,log_b,median of logged classification-plus-regression loss
+B,source_loss,276,300,0.15394552424550056,log_b,median of logged classification-plus-regression loss
+B,target_loss,276,300,0.023682345869019628,log_b,median of logged classification-plus-regression loss
+B,source_loss,301,325,0.13974551111459732,log_b,median of logged classification-plus-regression loss
+B,target_loss,301,325,0.015309224487282336,log_b,median of logged classification-plus-regression loss
+B,source_loss,326,350,0.1731710061430931,log_b,median of logged classification-plus-regression loss
+B,target_loss,326,350,0.015164941549301147,log_b,median of logged classification-plus-regression loss
+B,source_loss,351,375,0.1299339085817337,log_b,median of logged classification-plus-regression loss
+B,target_loss,351,375,0.011233133263885975,log_b,median of logged classification-plus-regression loss
+B,source_loss,376,400,0.11452686786651611,log_b,median of logged classification-plus-regression loss
+B,target_loss,376,400,0.018854348920285702,log_b,median of logged classification-plus-regression loss
+B,source_loss,401,425,0.11611035466194153,log_b,median of logged classification-plus-regression loss
+B,target_loss,401,425,0.01273927092552185,log_b,median of logged classification-plus-regression loss
+B,source_loss,426,450,0.131853848695755,log_b,median of logged classification-plus-regression loss
+B,target_loss,426,450,0.016429696697741747,log_b,median of logged classification-plus-regression loss
+B,source_loss,451,475,0.1251998506486416,log_b,median of logged classification-plus-regression loss
+B,target_loss,451,475,0.0018489696085453033,log_b,median of logged classification-plus-regression loss
+B,source_loss,476,500,0.139793049544096,log_b,median of logged classification-plus-regression loss
+B,target_loss,476,500,0.003194647841155529,log_b,median of logged classification-plus-regression loss
+C,source_loss,1,25,0.10526302829384804,log_c,median of logged classification-plus-regression loss
+C,target_loss,1,25,0.13423316553235054,log_c,median of logged classification-plus-regression loss
+C,source_loss,26,50,0.1568228523246944,log_c,median of logged classification-plus-regression loss
+C,target_loss,26,50,0.10233714431524277,log_c,median of logged classification-plus-regression loss
+C,source_loss,51,75,0.16423409059643745,log_c,median of logged classification-plus-regression loss
+C,target_loss,51,75,0.12783755362033844,log_c,median of logged classification-plus-regression loss
+C,source_loss,76,100,0.11147252470254898,log_c,median of logged classification-plus-regression loss
+C,target_loss,76,100,0.08739572390913963,log_c,median of logged classification-plus-regression loss
+C,source_loss,101,125,0.19824952632188797,log_c,median of logged classification-plus-regression loss
+C,target_loss,101,125,0.1368650570511818,log_c,median of logged classification-plus-regression loss
+C,source_loss,126,150,0.15297896414995193,log_c,median of logged classification-plus-regression loss
+C,target_loss,126,150,0.10625012218952179,log_c,median of logged classification-plus-regression loss
+C,source_loss,151,175,0.2652437463402748,log_c,median of logged classification-plus-regression loss
+C,target_loss,151,175,0.15916472766548395,log_c,median of logged classification-plus-regression loss
+C,source_loss,176,200,0.19922142289578915,log_c,median of logged classification-plus-regression loss
+C,target_loss,176,200,0.10602011904120445,log_c,median of logged classification-plus-regression loss
+C,source_loss,201,225,0.19156168773770332,log_c,median of logged classification-plus-regression loss
+C,target_loss,201,225,0.12305334396660328,log_c,median of logged classification-plus-regression loss
+C,source_loss,226,250,0.14481347426772118,log_c,median of logged classification-plus-regression loss
+C,target_loss,226,250,0.07913367822766304,log_c,median of logged classification-plus-regression loss
+C,source_loss,251,275,0.15629207761958241,log_c,median of logged classification-plus-regression loss
+C,target_loss,251,275,0.10215583443641663,log_c,median of logged classification-plus-regression loss
+C,source_loss,276,300,0.14000842534005642,log_c,median of logged classification-plus-regression loss
+C,target_loss,276,300,0.07866603508591652,log_c,median of logged classification-plus-regression loss
+C,source_loss,301,325,0.14190685376524925,log_c,median of logged classification-plus-regression loss
+C,target_loss,301,325,0.07651426456868649,log_c,median of logged classification-plus-regression loss
+C,source_loss,326,350,0.1623285710811615,log_c,median of logged classification-plus-regression loss
+C,target_loss,326,350,0.07233426487073302,log_c,median of logged classification-plus-regression loss
+C,source_loss,351,375,0.133036307990551,log_c,median of logged classification-plus-regression loss
+C,target_loss,351,375,0.07524019852280617,log_c,median of logged classification-plus-regression loss
+C,source_loss,376,400,0.1433805264532566,log_c,median of logged classification-plus-regression loss
+C,target_loss,376,400,0.044652607291936874,log_c,median of logged classification-plus-regression loss
+C,source_loss,401,425,0.11759861931204796,log_c,median of logged classification-plus-regression loss
+C,target_loss,401,425,0.06574639584869146,log_c,median of logged classification-plus-regression loss
+C,source_loss,426,450,0.12437654286623001,log_c,median of logged classification-plus-regression loss
+C,target_loss,426,450,0.05389845743775368,log_c,median of logged classification-plus-regression loss
+C,source_loss,451,475,0.12099244445562363,log_c,median of logged classification-plus-regression loss
+C,target_loss,451,475,0.054067337885499,log_c,median of logged classification-plus-regression loss
+C,source_loss,476,500,0.14767917478457093,log_c,median of logged classification-plus-regression loss
+C,target_loss,476,500,0.06555488798767328,log_c,median of logged classification-plus-regression loss
+B half,source_loss,1,25,0.10484945401549339,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,1,25,0.011055324226617813,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,26,50,0.17107966542243958,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,26,50,0.02299691503867507,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,51,75,0.17496559768915176,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,51,75,0.02511298656463623,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,76,100,0.11189627833664417,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,76,100,0.006727845873683691,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,101,125,0.21268457919359207,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,101,125,0.030511237680912018,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,126,150,0.21908489987254143,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,126,150,0.027328936383128166,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,151,175,0.1898285560309887,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,151,175,0.02636680705472827,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,176,200,0.29990076273679733,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,176,200,0.022323891520500183,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,201,225,0.22713461890816689,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,201,225,0.07892923429608345,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,226,250,0.2501077428460121,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,226,250,0.05542141571640968,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,251,275,0.24598615989089012,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,251,275,0.03625522926449776,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,276,300,0.2179453782737255,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,276,300,0.02637808956205845,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,301,325,0.2106868214905262,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,301,325,0.04646636452525854,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,326,350,0.22924990952014923,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,326,350,0.028435060288757086,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,351,375,0.2520437203347683,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,351,375,0.02998214215040207,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,376,400,0.19163184612989426,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,376,400,0.043715208768844604,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,401,425,0.18228820152580738,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,401,425,0.03057067096233368,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,426,450,0.22723199427127838,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,426,450,0.05257657961919904,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,451,475,0.18126576766371727,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,451,475,0.013633252121508121,log_b_half,median of logged classification-plus-regression loss
+B half,source_loss,476,500,0.2167382836341858,log_b_half,median of logged classification-plus-regression loss
+B half,target_loss,476,500,0.02423885464668274,log_b_half,median of logged classification-plus-regression loss
+C half,source_loss,1,25,0.10519998893141747,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,1,25,0.13677909784018993,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,26,50,0.1525084413588047,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,26,50,0.1137545183300972,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,51,75,0.1649977546185255,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,51,75,0.13565140031278133,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,76,100,0.1206468865275383,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,76,100,0.09531651996076107,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,101,125,0.18893883004784584,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,101,125,0.1313391737639904,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,126,150,0.15700238198041916,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,126,150,0.12785013020038605,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,151,175,0.32840265333652496,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,151,175,0.14896455593407154,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,176,200,0.2382991537451744,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,176,200,0.12832065485417843,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,201,225,0.20040124654769897,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,201,225,0.16845599561929703,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,226,250,0.15347770601511002,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,226,250,0.11385248973965645,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,251,275,0.14816013909876347,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,251,275,0.12766577675938606,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,276,300,0.12496181018650532,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,276,300,0.08004240784794092,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,301,325,0.17017795890569687,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,301,325,0.0917420769110322,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,326,350,0.19246860966086388,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,326,350,0.10259588807821274,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,351,375,0.1492458265274763,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,351,375,0.08889187686145306,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,376,400,0.15213190391659737,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,376,400,0.07306510955095291,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,401,425,0.15171972662210464,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,401,425,0.08050485281273723,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,426,450,0.13030005246400833,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,426,450,0.10908153466880322,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,451,475,0.11763931810855865,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,451,475,0.06251506227999926,log_c_half,median of logged classification-plus-regression loss
+C half,source_loss,476,500,0.14726285636425018,log_c_half,median of logged classification-plus-regression loss
+C half,target_loss,476,500,0.10558614134788513,log_c_half,median of logged classification-plus-regression loss
+CE auxiliary,classification,1,90,0.7507826089859009,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1,90,0.1565415933728218,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,91,180,0.6698904037475586,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,91,180,0.1497238129377365,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,181,270,0.6491125524044037,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,181,270,0.15655218064785004,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,271,360,0.5590859353542328,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,271,360,0.1432804837822914,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,361,450,0.5446427464485168,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,361,450,0.14573977142572403,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,451,540,0.5132222175598145,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,451,540,0.14714981615543365,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,541,630,0.4690117835998535,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,541,630,0.12586111575365067,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,631,720,0.42142757773399353,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,631,720,0.1244027316570282,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,721,810,0.32898861169815063,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,721,810,0.10608864575624466,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,811,900,0.3008421063423157,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,811,900,0.09242058172821999,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,901,990,0.27548274397850037,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,901,990,0.07977746799588203,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,991,1080,0.2744949162006378,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,991,1080,0.07933072000741959,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1081,1170,0.23292949050664902,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1081,1170,0.07152314856648445,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1171,1260,0.2323266938328743,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1171,1260,0.06868021190166473,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1261,1350,0.20419517159461975,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1261,1350,0.07135532051324844,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1351,1440,0.20617908239364624,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1351,1440,0.06682946160435677,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1441,1530,0.1736263781785965,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1441,1530,0.06637082248926163,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1531,1620,0.17242170125246048,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1531,1620,0.05710973963141441,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1621,1710,0.1590953692793846,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1621,1710,0.06244671531021595,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1711,1800,0.15934468805789948,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1711,1800,0.06556230410933495,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1801,1890,0.17231565713882446,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1801,1890,0.0620297696441412,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1891,1980,0.1758052557706833,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1891,1980,0.06607996299862862,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,1981,2070,0.15716150403022766,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,1981,2070,0.054809099063277245,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2071,2160,0.14551647007465363,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2071,2160,0.05938531085848808,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2161,2250,0.1335585042834282,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2161,2250,0.055351246148347855,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2251,2340,0.13876114040613174,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2251,2340,0.06396640092134476,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2341,2430,0.1196303479373455,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2341,2430,0.05675806105136871,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2431,2520,0.14079027622938156,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2431,2520,0.056320782750844955,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2521,2610,0.12234510853886604,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2521,2610,0.061897868290543556,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2611,2700,0.139501191675663,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2611,2700,0.0614684522151947,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2701,2790,0.11529584974050522,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2701,2790,0.05047276243567467,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2791,2880,0.1312244012951851,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2791,2880,0.05509898625314236,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2881,2970,0.13627074658870697,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2881,2970,0.06304961070418358,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,2971,3060,0.12391885742545128,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,2971,3060,0.04643545672297478,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3061,3150,0.11608599498867989,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3061,3150,0.04875335283577442,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3151,3240,0.11307970806956291,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3151,3240,0.052250027656555176,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3241,3330,0.12314238399267197,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3241,3330,0.05685337260365486,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3331,3420,0.13750603795051575,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3331,3420,0.05914139933884144,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3421,3510,0.1085950918495655,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3421,3510,0.0488568339496851,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3511,3600,0.12902051955461502,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3511,3600,0.056301673874258995,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3601,3690,0.12932729721069336,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3601,3690,0.051146550104022026,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3691,3780,0.1296849250793457,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3691,3780,0.04971426725387573,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3781,3870,0.1283295378088951,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3781,3870,0.05844198726117611,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3871,3960,0.13244803249835968,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3871,3960,0.05430581793189049,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,3961,4050,0.12744765728712082,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,3961,4050,0.04447309859097004,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4051,4140,0.09241275489330292,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4051,4140,0.04378557205200195,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4141,4230,0.10177016630768776,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4141,4230,0.04566523991525173,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4231,4320,0.10541943833231926,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4231,4320,0.04337437450885773,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4321,4410,0.12235907837748528,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4321,4410,0.052440840750932693,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4411,4500,0.09947165846824646,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4411,4500,0.03952340967953205,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4501,4590,0.11137356609106064,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4501,4590,0.05456054210662842,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4591,4680,0.10767525434494019,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4591,4680,0.048741644248366356,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4681,4770,0.12324591353535652,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4681,4770,0.04672379605472088,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4771,4860,0.10580465570092201,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4771,4860,0.04533670097589493,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4861,4950,0.10180669277906418,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4861,4950,0.039363617077469826,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,4951,5040,0.11531412601470947,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,4951,5040,0.04208727739751339,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,5041,5130,0.09704899787902832,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,5041,5130,0.04190569743514061,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,5131,5220,0.1042054072022438,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,5131,5220,0.0398245994001627,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,5221,5310,0.10758117586374283,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,5221,5310,0.03699863143265247,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,5311,5400,0.09595486894249916,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,5311,5400,0.04034976847469807,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,5401,5490,0.11419129371643066,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,5401,5490,0.04440165124833584,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,5491,5580,0.10146237909793854,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,5491,5580,0.04229711554944515,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,classification,5581,5670,0.09082900360226631,ce_train,median logged component in each consecutive 90-update window
+CE auxiliary,regression,5581,5670,0.04490610398352146,ce_train,median logged component in each consecutive 90-update window

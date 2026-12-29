@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img">
+<title>V2.9G compared three continuations from the same starting detector</title>
+<desc>Frozen Z also goes to evaluation. A, B and C have 500 updates. B and C have equal reviewed area.</desc>
+<rect width="1080" height="420" rx="18" fill="#f0f6fa"/>
+<text x="35" y="52" fill="#17283a" font-family="system-ui" font-size="31" font-weight="700">One starting detector, three matched continuations</text>
+<text x="35" y="80" fill="#506579" font-family="system-ui" font-size="16">V2.9G · 500 updates for A, B and C · equal reviewed area for B and C</text>
+<path d="M267 218 H306 M306 145 V299 M686 145 H727 V299 M686 222 H727 M686 299 H727" fill="none" stroke="#4b6479" stroke-width="2"/>
+<path d="M306 145 H342 M306 222 H342 M306 299 H342 M727 218 H764" fill="none" stroke="#4b6479" stroke-width="2"/>
+<path d="M337 140 l5 5 -5 5 M337 217 l5 5 -5 5 M337 294 l5 5 -5 5 M759 213 l5 5 -5 5" fill="none" stroke="#4b6479" stroke-width="2"/>
+<path d="M151 290 V374 H906 V294 m-5 5 l5 -5 l5 5" fill="none" stroke="#4b6479" stroke-width="2"/>
+<text x="530" y="402" text-anchor="middle" fill="#506579" font-family="system-ui" font-size="15">Frozen Z baseline goes directly to scoring</text>
+<rect x="35" y="145" width="232" height="145" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="49" y="159" width="4" height="117" rx="2" fill="#087f79"/>
+<text x="64" y="171" fill="#17283a" font-family="system-ui" font-size="18" font-weight="700">V2.8 Z</text>
+<text x="64" y="194" fill="#506579" font-family="system-ui" font-size="15">Frozen source checkpoint</text>
+<text x="64" y="215" fill="#506579" font-family="system-ui" font-size="15">Common start for A, B and C</text>
+<rect x="346" y="113" width="340" height="65" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="360" y="127" width="4" height="37" rx="2" fill="#3462a5"/>
+<text x="375" y="139" fill="#17283a" font-family="system-ui" font-size="18" font-weight="700">A · source only</text>
+<text x="375" y="162" fill="#506579" font-family="system-ui" font-size="15">Six breast crops per update</text>
+<rect x="346" y="190" width="340" height="65" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="360" y="204" width="4" height="37" rx="2" fill="#8153a1"/>
+<text x="375" y="216" fill="#17283a" font-family="system-ui" font-size="18" font-weight="700">B · random acquisition</text>
+<text x="375" y="239" fill="#506579" font-family="system-ui" font-size="15">Matched breast crops + random P crops</text>
+<rect x="346" y="267" width="340" height="65" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="360" y="281" width="4" height="37" rx="2" fill="#a95b26"/>
+<text x="375" y="293" fill="#17283a" font-family="system-ui" font-size="18" font-weight="700">C · density acquisition</text>
+<text x="375" y="316" fill="#506579" font-family="system-ui" font-size="15">Matched breast crops + density P crops</text>
+<rect x="768" y="145" width="277" height="145" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="782" y="159" width="4" height="117" rx="2" fill="#4a7285"/>
+<text x="797" y="171" fill="#17283a" font-family="system-ui" font-size="18" font-weight="700">Melanoma E</text>
+<text x="797" y="194" fill="#506579" font-family="system-ui" font-size="15">Common scoring for all four</text>
+<text x="797" y="215" fill="#506579" font-family="system-ui" font-size="15">Compare C with B and A</text>
+<text x="797" y="236" fill="#506579" font-family="system-ui" font-size="15">Check FP and count error</text>
+</svg>

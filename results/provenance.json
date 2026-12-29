@@ -1,0 +1,110 @@
+{
+  "day2": {
+    "archive_locator": "runs/baseline_day2_seed42/evaluation/metrics.json",
+    "sha256": "9b4e3b80584700cbbf0f58fc6e777420273e4d56ffc5ee43f828a808972b6d34"
+  },
+  "day2b": {
+    "archive_locator": "runs/baseline_day2b_seed42/calibration/comparison.json",
+    "sha256": "ad0efba345f69328104679e766e4dc59597e2f21d3dac29794d8d71b8b5c6ae5"
+  },
+  "day3": {
+    "archive_locator": "runs/day3_error_predictor_feasibility/summary.json",
+    "sha256": "884ba40cb9facf9a24597fea5daec2fc3347b6c0392988d57ad2c384dfd5954f"
+  },
+  "cv": {
+    "archive_locator": "reports/DAY2_V2_2_FIVE_FOLD_METRICS.json",
+    "sha256": "7a02f3725b863ba0614f9c9286d8c388b09caf91ebe689ddfc59d608516b67e4"
+  },
+  "cv1": {
+    "archive_locator": "reports/DAY2_V2_1_FIVE_FOLD_METRICS.json",
+    "sha256": "ba386f5f6e2112388583e317133ca4484d8c6bff52264d9690cc4873c0f05d04"
+  },
+  "oracle": {
+    "archive_locator": "runs/v2_3a_oracle_baselines/metrics.json",
+    "sha256": "ea840e7c1314502d01168fe1b01efb5dc8e7eacb97be20d8fbb53498f73e8fff"
+  },
+  "ridge": {
+    "archive_locator": "runs/v2_3b_ridge/results.json",
+    "sha256": "3d22d0fb9d3b492ef94b1ebe4bb8af0351818911f24c2f645d26efa585e3ec4a"
+  },
+  "transfer": {
+    "archive_locator": "runs/v2_4a_exploratory_scores/results.json",
+    "sha256": "a3ccd9fed87ec3c893461c49799d8174cf60d23cafeadce6f6780552a4db5c70"
+  },
+  "adapt": {
+    "archive_locator": "runs/v2_5b4_scientific/score_execution/aggregate_summary.json",
+    "sha256": "cb1e39485e76e6faae6509d23c4f6bf117a84b8ef72c7118740c41aa1f4c5423"
+  },
+  "grid": {
+    "archive_locator": "reports/v2_6b_operating_envelope/execution/threshold_results.json",
+    "sha256": "9b8a77a8e98c4726d51ee04082c996a900b06171667e6e0b64ce35ed3b980c8a"
+  },
+  "breast": {
+    "archive_locator": "runs/v2_8d_source_assessment/reference_scoring_recovery/results.json",
+    "sha256": "9ca08726d2b27f40e97edefee406164ac24e1ad7cbe07818c28e7d1602c356fd"
+  },
+  "audit8": {
+    "archive_locator": "reports/v2_8d_readiness/training_audit.json",
+    "sha256": "782d1dd0d61b85b46b2f8b69962e2812edb35481918e8da1c18ed7952cd00e62"
+  },
+  "g": {
+    "archive_locator": "runs/v2_9g_pilot/score/results.json",
+    "sha256": "c7690accb3ef0c9499bcd4805426da5d1cad620bb687e66c678133e8184df7dc"
+  },
+  "h": {
+    "archive_locator": "runs/v2_9h_half_target/score/results.json",
+    "sha256": "f8330164c0fa6e7767e6ddb7d7793c02940fd7766e67da6cc49469dfbf7f261c"
+  },
+  "count": {
+    "archive_locator": "runs/v3_0_count_audit_e/results.json",
+    "sha256": "24abe688394dc765b0dc67b2a2fd66386088a72c24d98e5b8d76370aaefb14bc"
+  },
+  "verify": {
+    "archive_locator": "runs/v3_1_joint_scoring_full_z/results.json",
+    "sha256": "ee8358d42928b287f0c6f180a98fd8dc2cb9b330cfa1031cd597b84885918b38"
+  },
+  "bg": {
+    "archive_locator": "runs/v3_2_joint_scoring/results.json",
+    "sha256": "4ae6e715d828340d1f65d679c305f619f58c512987ea46d3a51190479d3d6b42"
+  },
+  "p_gate": {
+    "archive_locator": "runs/performance_first_p_gate_v1/aggregate/result.json",
+    "sha256": "ba82854c8387dcf6973e7f70db1de34dd9f8116dcfd6217107969fd21e5d500f"
+  },
+  "a1": {
+    "archive_locator": "research_strategy/performance_first_v1/A1_OPTIMIZER_RECEIPT.json",
+    "sha256": "c3c77154677964a2d4bd19c2ec47b93e4497a36119c50945e04eac165483ba8d"
+  },
+  "log_a": {
+    "archive_locator": "runs/v2_9g_pilot/train-A/train.jsonl",
+    "sha256": "272e62c6dd1e88e96807f6727c7fa2e2812560e339ce8596141522dcf5f543a8"
+  },
+  "log_b": {
+    "archive_locator": "runs/v2_9g_pilot/train-B/train.jsonl",
+    "sha256": "131e124fd4f081fc3dc27c6046850587fe0c068c09583cf1a97ec1f6107e78e9"
+  },
+  "log_c": {
+    "archive_locator": "runs/v2_9g_pilot/train-C/train.jsonl",
+    "sha256": "bd0ba2301f578b896cc1e384074949b0b6608987f5eb53a8a69b208a6d7fcb4b"
+  },
+  "log_b_half": {
+    "archive_locator": "runs/v2_9h_half_target/B_half/train.jsonl",
+    "sha256": "8976b53eddb6b57af9c678085cb50583130ebb9c8d8b7f201885edda1a1943ed"
+  },
+  "log_c_half": {
+    "archive_locator": "runs/v2_9h_half_target/C_half/train.jsonl",
+    "sha256": "c9978f1c5bef23ff08f1418d9bd693088eaa31643c59975caca482a61526ec89"
+  },
+  "ce_fit": {
+    "archive_locator": "runs/v2_9g_ce_stage2_source/fit/completion.json",
+    "sha256": "fa4323ce0eb588d56c7cd00d29ee3b4cc77841cdf0c5154ca39a9381c9f0d93b"
+  },
+  "ce_export": {
+    "archive_locator": "runs/v2_9g_ce_stage2_source/export/receipt.json",
+    "sha256": "8f5d94883a39ac02c51a8ed48a8969668eeb6e2d46956522f82820a8b104c7a0"
+  },
+  "ce_train": {
+    "archive_locator": "runs/v2_9g_ce_stage2_source/fit/train.jsonl",
+    "sha256": "c3fb3c7450e4e0ea50ef42a8249513c72361e92e643604e73f45d626e30d8ecd"
+  }
+}

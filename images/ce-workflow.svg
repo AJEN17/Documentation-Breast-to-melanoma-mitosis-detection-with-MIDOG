@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="392" viewBox="0 0 1080 392" role="img">
+<title>V2.9G-CE prospective sequence</title><desc>Only verified stage receipts may change the documented status. Auxiliary fit Completed on 84 breast ROIs. Verified 18 holdout exports. Source selector Join authorized labels after export. Validate and freeze the Ridge fit. P compatibility Check how Z features differ. Decide whether to deploy. Commit CE cells Rank without melanoma labels. Match the B/C review area. Retrain matched arms Stage CE and controls per seed. Hold inference settings fixed. Score and report Seal predictions before labels. Report source and downstream gates.</desc>
+<rect width="1080" height="392" rx="18" fill="#f0f6fa"/>
+<path d="M 34 34 L 94 34" stroke="#087f79" stroke-width="5" stroke-linecap="round"/>
+<text x="34" y="75" fill="#17283a" font-family="system-ui,sans-serif" font-size="31" font-weight="700">V2.9G-CE prospective sequence</text>
+<text x="34" y="104" fill="#506579" font-family="system-ui,sans-serif" font-size="16">Only verified stage receipts may change the documented status.</text>
+<rect x="34.0" y="125" width="324.0" height="107" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="48.0" y="139" width="29" height="24" rx="5" fill="#087f79"/>
+<text x="62.5" y="156" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="14" font-weight="700">1</text>
+<text x="86.0" y="156" fill="#17283a" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Auxiliary fit</text>
+<text x="49.0" y="183" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Completed on 84 breast ROIs.</text>
+<text x="49.0" y="201" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Verified 18 holdout exports.</text>
+<path d="M361.0 179 h13 m-6 -5 l6 5 l-6 5" fill="none" stroke="#4b6479" stroke-width="1.5"/>
+<rect x="378.0" y="125" width="324.0" height="107" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="392.0" y="139" width="29" height="24" rx="5" fill="#3462a5"/>
+<text x="406.5" y="156" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="14" font-weight="700">2</text>
+<text x="430.0" y="156" fill="#17283a" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Source selector</text>
+<text x="393.0" y="183" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Join authorized labels after export.</text>
+<text x="393.0" y="201" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Validate and freeze the Ridge fit.</text>
+<path d="M705.0 179 h13 m-6 -5 l6 5 l-6 5" fill="none" stroke="#4b6479" stroke-width="1.5"/>
+<rect x="722.0" y="125" width="324.0" height="107" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="736.0" y="139" width="29" height="24" rx="5" fill="#8153a1"/>
+<text x="750.5" y="156" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="14" font-weight="700">3</text>
+<text x="774.0" y="156" fill="#17283a" font-family="system-ui,sans-serif" font-size="17" font-weight="700">P compatibility</text>
+<text x="737.0" y="183" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Check how Z features differ.</text>
+<text x="737.0" y="201" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Decide whether to deploy.</text>
+<rect x="34.0" y="257" width="324.0" height="107" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="48.0" y="271" width="29" height="24" rx="5" fill="#a95b26"/>
+<text x="62.5" y="288" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="14" font-weight="700">4</text>
+<text x="86.0" y="288" fill="#17283a" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Commit CE cells</text>
+<text x="49.0" y="315" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Rank without melanoma labels.</text>
+<text x="49.0" y="333" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Match the B/C review area.</text>
+<path d="M361.0 311 h13 m-6 -5 l6 5 l-6 5" fill="none" stroke="#4b6479" stroke-width="1.5"/>
+<rect x="378.0" y="257" width="324.0" height="107" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="392.0" y="271" width="29" height="24" rx="5" fill="#4a7285"/>
+<text x="406.5" y="288" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="14" font-weight="700">5</text>
+<text x="430.0" y="288" fill="#17283a" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Retrain matched arms</text>
+<text x="393.0" y="315" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Stage CE and controls per seed.</text>
+<text x="393.0" y="333" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Hold inference settings fixed.</text>
+<path d="M705.0 311 h13 m-6 -5 l6 5 l-6 5" fill="none" stroke="#4b6479" stroke-width="1.5"/>
+<rect x="722.0" y="257" width="324.0" height="107" rx="12" fill="white" stroke="#dbe5ed"/>
+<rect x="736.0" y="271" width="29" height="24" rx="5" fill="#957932"/>
+<text x="750.5" y="288" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="14" font-weight="700">6</text>
+<text x="774.0" y="288" fill="#17283a" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Score and report</text>
+<text x="737.0" y="315" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Seal predictions before labels.</text>
+<text x="737.0" y="333" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Report source and downstream gates.</text>
+</svg>
