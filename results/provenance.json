@@ -106,5 +106,57 @@
   "ce_train": {
     "archive_locator": "runs/v2_9g_ce_stage2_source/fit/train.jsonl",
     "sha256": "c3fb3c7450e4e0ea50ef42a8249513c72361e92e643604e73f45d626e30d8ecd"
+  },
+  "ce_final": {
+    "archive_locator": "Owner-held verified CE melanoma E aggregate results",
+    "sha256": "d586450de2ca37c0d9cafa6598e16312c2159e59cf80f9fb10681e63f7d507a1"
+  },
+  "ce_final_receipt": {
+    "archive_locator": "Owner-held final CE scoring receipt",
+    "sha256": "c3bfbbcab5c13fb42150686d45211fc3a40330fd02982def42ba42ebab704d09"
+  },
+  "ce_breast_ranking": {
+    "archive_locator": "Owner-held bounded breast ranking comparison summary",
+    "sha256": "b41eed796e2d7c2d4e684dafc71f2ae5c4ef0e903cd38ed980a9ef795d763f81"
+  },
+  "ce_breast_ranking_receipt": {
+    "archive_locator": "Owner-held bounded breast ranking comparison receipt",
+    "sha256": "b61e4cec9582929866167bc7377d1946bbedfc376dda8a8faa76c7da79dd6805"
+  },
+  "ce_source_validation": {
+    "archive_locator": "Owner-held Stage 3 source validation report",
+    "sha256": "6f57709efc07e44dbba621d20646d8fe8fcb271b8f01fbf0c7f7f1446b6f1bc6"
+  },
+  "ce_source_join_receipt": {
+    "archive_locator": "Owner-held Stage 3 source join receipt",
+    "sha256": "e5136b1f0e15c35813e12ab57236b7edfd00d3f8c741434e9067e0eacfb2719e"
+  },
+  "ce_p_compatibility": {
+    "archive_locator": "Owner-held label-free Stage 4 compatibility receipt",
+    "sha256": "36e19cd96e111094b76be8eca4867ff3d16759a760ca50efc00fdc5932e9181c"
+  },
+  "ce_selection": {
+    "archive_locator": "Owner-held label-blind CE selection receipt",
+    "sha256": "e7a34193be92198dbbf5cdc5464296faa60a4f6a7b7e781cc8d889f4d3e5abc2"
+  },
+  "ce_supervision": {
+    "archive_locator": "Owner-held confined CE supervision release receipt",
+    "sha256": "640ae0300cb98ff19fe8ce3bfb0993e4c0025d8a96c8b0a83f09b589dee572d1"
+  },
+  "ce_release_failure": {
+    "archive_locator": "Owner-held CE supervision v1 failure receipt",
+    "sha256": "0b6b625326565180983100d7c4baec3b86dd46965e73bcf12f40c0413c66e829"
+  },
+  "ce_training_failure": {
+    "archive_locator": "Owner-held first CE training series failure receipt",
+    "sha256": "e578dffef8d0422a72a7877f84858324da7d266342bc31b643efb4f166d1429e"
+  },
+  "ce_training_complete": {
+    "archive_locator": "Owner-held training recovery and five terminal fit receipt",
+    "sha256": "25e4267bd3fba49d3be57a5cec057e892faa13228c60b1512f18b639e233b4dc"
+  },
+  "ce_panel_receipt": {
+    "archive_locator": "Owner-held sealed 90-record image-only panel receipt",
+    "sha256": "3752a18059627b1c64aeb65b807d9fc1f9291bb5a46c22785efeb293fa550aac"
   }
 }

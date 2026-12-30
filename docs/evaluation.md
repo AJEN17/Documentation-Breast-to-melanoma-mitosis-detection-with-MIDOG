@@ -23,4 +23,6 @@
 
 Low-floor proposal coverage answers whether a reference had a detectable candidate somewhere in a permissive list. It can coexist with many false positives. Report it with the diagnostic candidate burden.
 
-Intervals from paired ROI resampling condition on the included specimens and trained models. An ROI is not necessarily an independent patient. Repeated E evaluation, small panels and single acquisition draws limit the claims. See the [full column-level provenance](../results/provenance.json).
+For the completed CE experiment, the image-only export was sealed before reference scoring. The original Z/A42/B42/C42 scores replayed exactly, followed by the five new fits. The strict `>0.575` threshold was taken from the frozen Z protocol and used unchanged. FP/mm² uses the full scored ROI area. Two-seed means average the seed metrics.
+
+The CE paired 95% intervals use 2,000 whole-ROI bootstrap draws with PCG64 seed 20261127 and common draws across models and seeds. The counts of undefined draws and better/tied/worse/undefined ROIs are retained in the aggregate contrast table. The intervals condition on these trained models and observed specimens. Repeated E evaluation, unresolved patient and parent-slide grouping, two optimizer seeds and one acquisition footprint per policy limit the claims. [Final results and thresholds](../RESULTS.md#v29g-ce-status) · [Aggregate contrasts](../results/ce-contrasts.csv) · [Provenance](../results/provenance.json).

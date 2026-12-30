@@ -1,0 +1,31 @@
+# Local development
+.venv/
+__pycache__/
+.DS_Store
+.env*
+*.log
+
+# Scientific inputs and locally generated artifacts
+*.tif
+*.tiff
+*.svs
+*.ndpi
+*.dcm
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.npz
+*.npy
+*.parquet
+*.zip
+*.jsonl
+runs/
+splits/
+reference/
+checkpoints/
+predictions/
+private/
+_private/
+github_documentation_staging/

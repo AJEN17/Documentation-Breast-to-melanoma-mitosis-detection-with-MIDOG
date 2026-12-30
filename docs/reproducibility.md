@@ -19,6 +19,21 @@ The demo runs on CPU using two invented references and two prediction sets. It i
 
 For source provenance, locate the digest and archive pointer in [provenance.json](../results/provenance.json). The underlying owner-held result archives and scientific checkpoints were intentionally omitted. The source field in the public dataset identifies that evidence. You can reproduce the public figures from the included tables. Full scientific execution requires matching data and checkpoint identities, owner-authorized data access, the frozen code, stage-specific receipts, and the correct runtime. The public demo and figures run without any owner credentials.
 
+## Trace the completed CE results
+
+The original run order was auxiliary fit and export → source validation and all-18 Ridge refit → archived Z feature replay → frozen CE commitment → scoped supervision → matched detector fits → sealed E exports → scoring. The [CE chapter](experiments/06-current-count-error.md) records the exact feature definitions, spatial rules and train/holdout design. The [evaluation guide](evaluation.md) defines the scorer and paired analysis. The public files are projections of cohort aggregates. The original scoped execution packages, private inputs and exact replay code remain in the project archive.
+
+| Public table | What you can check |
+| --- | --- |
+| [CE melanoma scores](../results/ce-scores.csv) | Nine model rows and four arithmetic means with checkpoint identifiers and their source fields. |
+| [CE paired contrasts](../results/ce-contrasts.csv) | Per-seed and mean CE−Z/A/B/C differences, paired intervals and aggregated ROI consistency. |
+| [CE frozen gates](../results/ce-gates.csv) | Original AP margins, per-seed safeguards and preserved source decisions. |
+| [Source regression results](../results/ce-source-regression.csv) | Recorded pooled, specimen-equal and fold-range MAE from the grouped validation. |
+| [Source ranking comparison](../results/ce-source-ranking.csv) | Error-unit capture at a common reviewed area, challenger contrasts and the random draw distribution summary. |
+| [Provenance map](../results/provenance.json) | SHA-256 for source validation, label-free compatibility, commitment, release, failures, recovery, prediction coverage and final scoring. |
+
+The final scoring receipt is `c3bfbbcab5c13fb42150686d45211fc3a40330fd02982def42ba42ebab704d09`. The source aggregate for the new melanoma tables is identified by `d586450de2ca37c0d9cafa6598e16312c2159e59cf80f9fb10681e63f7d507a1`. A digest identifies an owner-held artifact. Independent scientific reruns need the authorized study inputs, matching software and frozen implementation in addition to this documentation.
+
 ## Compute
 
 The MacBook Air M4 study host had 16 GiB unified memory. The later frozen environment used macOS 15.5, Python 3.13.12, PyTorch 2.11.0, Torchvision 0.26.0 and the MPS backend. V3.2 used CPU FP32 for the loss computation after a runtime recovery, with the model running on MPS. Validate versions for each original experiment if attempting a separately authorized replication.
@@ -33,7 +48,7 @@ The MacBook Air M4 study host had 16 GiB unified memory. The later frozen enviro
 
 ![Observed peak MPS driver allocation for selected archival runs](../images/memory.svg)
 
-The CE auxiliary source fit completed 5,670 updates in 5 h 57 m 16 s of recorded fit wall time. The training table separately records its original estimate and the proposed downstream optimizer budget.
+The CE auxiliary source fit completed 5,670 updates in **5 h 57 m 16 s** of recorded fit wall time. The five later CE/control fits totaled **4 h 31 m 14 s** of accepted optimizer updates. B43 includes its 50 committed updates and the verified continuation from update 51. The training table preserves both the prospective estimate and the measured optimizer times. The CE run used the pinned environment above, with NumPy 2.2.6 and Pillow 10.4.0. [Training and recovery details](experiments/06-current-count-error.md#3-training-deviations-and-final-scoring).
 
 Driver allocation measures a GPU-side component and does not include total process memory. The full V2.8 audit separately reported peak process RSS about 1.39 GiB. See [resource observations](../results/resources.csv).
 

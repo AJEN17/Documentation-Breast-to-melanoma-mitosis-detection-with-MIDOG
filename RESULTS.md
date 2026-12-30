@@ -218,7 +218,93 @@ A1 examined optimizer differences on invented fixtures. The measured difference 
 
 ## V2.9G-CE status
 
-**Verified auxiliary fit and image-only export.** The seed-42 breast detector completed **5,670 updates** on **84 training specimens** in **5 h 57 m 16 s** of recorded fit wall time. The verifier confirmed all **18 held-out prediction files**. Efficacy metrics remain unmeasured for these files. Ridge validation, transfer to Z, CE selection, adaptation and matched E scoring remain pending.
+**Complete. Technical scoring PASS. Scientific advancement FAIL.** The final evaluation scored nine models on the same ten melanoma E development specimens. The scoring operation first reproduced archived Z, A42, B42 and C42 scores exactly. Source Gate B remains PASS and source Gate C remains FAIL.
+
+[Detailed experiment chapter](docs/experiments/06-current-count-error.md) · [Full-precision score CSV](results/ce-scores.csv) · [Paired contrasts CSV](results/ce-contrasts.csv) · [Frozen gates CSV](results/ce-gates.csv)
+
+### Final melanoma E scores
+
+Z is the frozen V2.8 checkpoint. A continues breast training. B, C and CE use equal-area random, density and count-error-guided selections, respectively. The digits on each model name give its training seed. All continuation checkpoints are from update 500. AP uses ranked point detections matched one-to-one within 7.5 µm. Operating scores use strict **>0.575**. Count MAE and signed bias are in mitoses per ROI. Negative bias means undercounting. The mean rows average the two seed metrics with equal weight, including the counts.
+
+| Model | Point AP | Precision | Recall | F1 | TP | FP | FN | Count MAE | Signed bias | FP/mm² |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Z | 0.6942 | 0.7050 | 0.6049 | 0.6512 | 98 | 41 | 64 | 2.50 | −2.30 | 2.0435 |
+| A42 | 0.7505 | 0.6575 | 0.7346 | 0.6939 | 119 | 62 | 43 | 3.90 | +1.90 | 3.0901 |
+| B42 | 0.7336 | 0.8660 | 0.5185 | 0.6486 | 84 | 13 | 78 | 6.50 | −6.50 | 0.6479 |
+| C42 | 0.7097 | 0.7364 | 0.5864 | 0.6529 | 95 | 34 | 67 | 4.50 | −3.30 | 1.6946 |
+| CE42 | 0.7215 | 0.7034 | 0.6296 | 0.6645 | 102 | 43 | 60 | 3.50 | −1.70 | 2.1431 |
+| A43 | 0.6935 | 0.6750 | 0.6667 | 0.6708 | 108 | 52 | 54 | 2.80 | −0.20 | 2.5917 |
+| B43 | 0.6856 | 0.7059 | 0.5926 | 0.6443 | 96 | 40 | 66 | 4.00 | −2.60 | 1.9936 |
+| C43 | 0.6671 | 0.6387 | 0.6111 | 0.6246 | 99 | 56 | 63 | 3.50 | −0.70 | 2.7911 |
+| CE43 | 0.7022 | 0.6516 | 0.6235 | 0.6372 | 101 | 54 | 61 | 3.70 | −0.70 | 2.6914 |
+| A mean | 0.7220 | 0.6662 | 0.7006 | 0.6823 | 113.5 | 57 | 48.5 | 3.35 | +0.85 | 2.8409 |
+| B mean | 0.7096 | 0.7859 | 0.5556 | 0.6465 | 90 | 26.5 | 72 | 5.25 | −4.55 | 1.3208 |
+| C mean | 0.6884 | 0.6876 | 0.5988 | 0.6388 | 97 | 45 | 65 | 4.00 | −2.00 | 2.2428 |
+| CE mean | 0.7118 | 0.6775 | 0.6265 | 0.6509 | 101.5 | 48.5 | 60.5 | 3.60 | −1.20 | 2.4173 |
+
+### What changed relative to each control
+
+The values below are two-seed mean differences, CE minus the comparator. For count MAE, a negative difference is better. Intervals use 2,000 paired whole-ROI draws with common indices across models and seeds.
+
+| Comparator | Δ AP [95% interval] | Δ F1 [95% interval] | Δ count MAE [95% interval] | Δ signed bias |
+| --- | ---: | ---: | ---: | ---: |
+| Z | +0.0177 [−0.0576, +0.0996] | −0.0003 [−0.0518, +0.0662] | +1.10 [−0.80, +3.00] | +1.10 |
+| A | −0.0101 [−0.0691, +0.0461] | −0.0315 [−0.0874, +0.0274] | +0.25 [−1.50, +2.25] | −2.05 |
+| B | +0.0023 [−0.0457, +0.0547] | +0.0044 [−0.0187, +0.0402] | −1.65 [−3.75, +0.20] | +3.35 |
+| C | +0.0235 [+0.0116, +0.0391] | +0.0121 [−0.0110, +0.0375] | −0.40 [−1.30, +0.45] | +0.80 |
+
+![Paired CE AP and count-MAE differences versus Z, A, B and C, with specimen bootstrap intervals](images/ce-melanoma-effects.svg)
+
+- **Density C.** CE improved AP by +0.0118 in seed 42 and +0.0351 in seed 43. The mean gain was **+0.0235 [95% interval +0.0116, +0.0391]**, below the +0.030 advancement margin. CE improved AP on eight of nine ROIs with defined AP in the two-seed summary, with one tie. F1 improved in both seeds. Mean recall rose by 2.78 percentage points and precision fell by 1.00 point. Count MAE improved by 1.00 in seed 42 and worsened by 0.20 in seed 43. Mean undercounting declined from −2.00 to −1.20. This comparison used two fixed footprints differing by 73 regions.
+- **Random B.** CE reduced count MAE in both seeds (−3.00 and −0.30), a 31.4% mean reduction. Mean recall rose by 7.10 percentage points, precision fell by 10.84 points, and FP density rose by 1.10/mm². The AP and F1 directions varied by seed. The FP-density safeguard failed in seed 42.
+- **Source-only A.** CE had lower mean AP and F1, lower recall in both seeds and 0.25 higher mean count MAE. The AP direction varied by seed.
+- **Frozen Z.** CE improved AP in both seeds and had nearly identical mean F1. Mean count MAE was 44% higher. Mean bias moved closer to zero (−2.30 to −1.20), while mean precision fell and mean FP density rose.
+
+The [paired contrasts CSV](results/ce-contrasts.csv) gives all ten metrics for each seed and the two-seed summaries, with absolute and relative changes, interval limits and better/tied/worse/undefined ROI counts. The interval against C excludes zero and contains the +0.030 margin. It supports a positive contrast on E, while the observed mean gain failed the margin. The experiment used two seeds and one acquisition footprint per policy. E is development-exposed, and patient and parent-slide grouping is unresolved.
+
+### Original scientific advancement rules
+
+All three prespecified mean AP gains failed.
+
+| Comparator | Mean CE AP gain | Required gain | Decision |
+| --- | ---: | ---: | ---: |
+| A | −0.0101 | +0.020 | FAIL |
+| B | +0.0023 | +0.030 | FAIL |
+| C | +0.0235 | +0.030 | FAIL |
+
+The following were required in each seed. Each cell gives the decision and the measured difference.
+
+| Comparator | Seed | AP > 0 | FP/mm² increase ≤ 1.00 | Count MAE increase ≤ 0.50 | Recall change ≥ −0.03 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A | 42 | FAIL (−0.0290) | PASS (−0.9470) | PASS (−0.4000) | FAIL (−0.1049) |
+| A | 43 | PASS (+0.0087) | PASS (+0.0997) | FAIL (+0.9000) | FAIL (−0.0432) |
+| B | 42 | FAIL (−0.0121) | FAIL (+1.4952) | PASS (−3.0000) | PASS (+0.1111) |
+| B | 43 | PASS (+0.0166) | PASS (+0.6978) | PASS (−0.3000) | PASS (+0.0309) |
+| C | 42 | PASS (+0.0118) | PASS (+0.4486) | PASS (−1.0000) | PASS (+0.0432) |
+| C | 43 | PASS (+0.0351) | PASS (−0.0997) | PASS (+0.2000) | PASS (+0.0123) |
+
+Z served as a descriptive baseline. Technical scoring PASS and the positive AP contrast versus C leave the overall **scientific advancement FAIL** decision intact. Direct melanoma regional error capture and predictive transfer remain unverified. No independent external validation was performed.
+
+### Breast source results
+
+These comparisons concern regional count-error capture on **18 breast holdouts**, with the same 484-cell review budget per policy. The matched melanoma adaptation experiment has its own endpoints.
+
+| Source ranking policy | Error units captured out of 174 | Capture share |
+| --- | ---: | ---: |
+| Frozen Ridge | 110 | 63.22% |
+| Logistic | 105 | 60.34% |
+| Pairwise | 104 | 59.77% |
+| Rank fusion | 102 | 58.62% |
+| Retained-score density | 96 | 55.17% |
+| Operating-count density | 68 | 39.08% |
+| Random selection mean | 37.151 | 21.35% |
+| Label-aware oracle | 169 | 97.13% |
+
+The label-aware oracle used the source references. Repeated random selection averaged 1,000 draws. Ridge captured more error units than the density rules, while its specimen-equal numerical regression MAE was **0.128271** versus **0.081117** for always predicting zero and **0.142556** for the operating-density Ridge regressor. Source Gate B passed for variation and support. Source Gate C failed on the regression requirement. [Source validation methods and results](docs/experiments/06-current-count-error.md#1-breast-training-and-selector-validation)
+
+### Auxiliary fit measurements
+
+The seed-42 auxiliary detector completed 5,670 updates on 84 breast specimens, with 18 other breast specimens reserved for later source validation. Fit wall time was **5 h 57 m 16 s**.
 
 | Training-log measure | First 100 updates | Last 100 updates |
 | --- | ---: | ---: |
@@ -228,6 +314,6 @@ A1 examined optimizer differences on invented fixtures. The measured difference 
 
 ![Classification and box regression loss over the auxiliary source fit](images/ce-training-loss.svg)
 
-The loss values describe the 84-specimen fit. Peak recorded process RSS was 0.90 GiB. See [chapter 6](docs/experiments/06-current-count-error.md) for verification and stage boundaries and the [aggregate table](results/aggregates.csv) for exact values.
+Peak recorded process RSS was 0.895 GiB. Later fixed scoring on the 18 held-out breast specimens measured AP **0.804783** and F1 **0.715134**. [Auxiliary holdout and selector details](docs/experiments/06-current-count-error.md#1-breast-training-and-selector-validation)
 
-[Working time and resource evidence](docs/reproducibility.md#compute) · [All experiments](EXPERIMENTS.md)
+[Compute and timing evidence](docs/reproducibility.md#compute) · [Original experiment chapters](EXPERIMENTS.md)

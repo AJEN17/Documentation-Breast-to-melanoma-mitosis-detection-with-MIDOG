@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="392" viewBox="0 0 1080 392" role="img">
-<title>The research journey in six chapters</title><desc>Completed executions and scientific advancement are tracked separately. Initial baselines Day 1–3 and V2.1/V2.2 Established the source baselines. Region selection V2.3A/B and V2.4 Measured capture and transfer. Improved detector V2.7 and V2.8 Adopted the reference-aligned Z. Adaptation V2.5, V2.6 and V2.9G/H Compared controls and policies. Later investigations V3.0–V3.2, A1, P support Preserved limited and negative results. Current CE V2.9G-CE · pending downstream Separately authorized stages.</desc>
+<title>The research journey in six chapters</title><desc>Completed executions and scientific advancement are tracked separately. Initial baselines Day 1–3 and V2.1/V2.2 Established the source baselines. Region selection V2.3A/B and V2.4 Measured capture and transfer. Improved detector V2.7 and V2.8 Adopted the reference-aligned Z. Adaptation V2.5, V2.6 and V2.9G/H Compared controls and policies. Later investigations V3.0–V3.2, A1, P support Preserved limited and negative results. Completed CE V2.9G-CE · nine-model E score Density AP gain missed the gate.</desc>
 <rect width="1080" height="392" rx="18" fill="#f0f6fa"/>
 <path d="M 34 34 L 94 34" stroke="#087f79" stroke-width="5" stroke-linecap="round"/>
 <text x="34" y="75" fill="#17283a" font-family="system-ui,sans-serif" font-size="31" font-weight="700">The research journey in six chapters</text>
@@ -41,7 +41,7 @@
 <rect x="722.0" y="257" width="324.0" height="107" rx="12" fill="white" stroke="#dbe5ed"/>
 <rect x="736.0" y="271" width="29" height="24" rx="5" fill="#957932"/>
 <text x="750.5" y="288" text-anchor="middle" fill="white" font-family="system-ui,sans-serif" font-size="14" font-weight="700">6</text>
-<text x="774.0" y="288" fill="#17283a" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Current CE</text>
-<text x="737.0" y="315" fill="#506579" font-family="system-ui,sans-serif" font-size="14">V2.9G-CE · pending downstream</text>
-<text x="737.0" y="333" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Separately authorized stages.</text>
+<text x="774.0" y="288" fill="#17283a" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Completed CE</text>
+<text x="737.0" y="315" fill="#506579" font-family="system-ui,sans-serif" font-size="14">V2.9G-CE · nine-model E score</text>
+<text x="737.0" y="333" fill="#506579" font-family="system-ui,sans-serif" font-size="14">Density AP gain missed the gate.</text>
 </svg>
