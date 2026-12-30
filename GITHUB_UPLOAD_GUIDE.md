@@ -2,7 +2,11 @@
 
 [Start with the README](README.md) · [What was checked](docs/validation.md) · [Image credits](images/ATTRIBUTION.md)
 
-## 1. Extract the ZIP
+## Updating this existing repository
+
+Work in a clone of this repository and use a documentation branch based on the current default branch. Stage only the reviewed public files. Run the checksum, validation and demo commands below, then inspect `git diff --cached` before committing. After the owner reviews the proposed update, push that branch and review its GitHub diff before any separate decision about merging. [GitHub’s branch push instructions](https://docs.github.com/en/get-started/using-git/pushing-commits-to-a-remote-repository)
+
+## 1. Extract the ZIP for a new repository
 
 In Finder, double-click `MIDOG_Research_GitHub_Ready.zip`. Open the extracted folder. You should see `README.md`, `RESULTS.md`, `EXPERIMENTS.md` and the `docs`, `images`, `results` and `scripts` folders. The README belongs at the top level of the GitHub repository.
 

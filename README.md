@@ -1,8 +1,8 @@
 # Breast-to-melanoma mitosis detection with MIDOG++
 
-We studied whether a detector trained on breast tissue could find and count mitotic figures in melanoma. We compared ordinary continued training with methods that select a small, equal area of melanoma tissue for review. The strongest ranking in the main development comparison came from continuing training on breast tissue. Counting error increased at the frozen cutoff.
+We studied whether a detector trained on breast tissue could find and count mitotic figures in melanoma. We compared ordinary continued training with methods that select a small, equal area of melanoma tissue for review. The completed count-error experiment tested whether reviewing regions where a breast-trained model expected its counts to be wrong would improve melanoma detection. It improved ranked detection over density selection in both training seeds, with a mean gain below the required margin.
 
-[Main results](#main-results) · [Experiment chapters](EXPERIMENTS.md) · [Current experiment](#current-experiment) · [Reproducibility](docs/reproducibility.md)
+[Main results](#main-results) · [Experiment chapters](EXPERIMENTS.md) · [Completed CE experiment](#current-experiment) · [Reproducibility](docs/reproducibility.md)
 
 | Breast carcinoma · training domain | Melanoma · transfer domain |
 | --- | --- |
@@ -17,10 +17,27 @@ A **mitotic figure** is the visible appearance of a cell dividing. Counting thes
 ## What we tested
 
 - **Strong source controls.** Compare the frozen breast detector Z with A, the same detector after ordinary source-only continuation.
-- **Equal-area acquisition.** Compare random cells B and confidence-density cells C. Control source exposure, optimizer updates and reviewed area.
-- **Other approaches.** Screen predicted count error, threshold recoverability, spatial disagreement, hard-negative reranking, and an explicit background-loss correction. The [experiment journey](EXPERIMENTS.md) covers completed, failed and deferred work.
+- **Equal-area acquisition.** Compare random cells B, confidence-density cells C and count-error-guided cells CE. Control source exposure, optimizer updates and reviewed area.
+- **Other approaches.** Investigate threshold recoverability, spatial disagreement, hard-negative reranking, and an explicit background-loss correction. The [experiment journey](EXPERIMENTS.md) covers completed, failed and deferred work.
 
 ## Main results
+
+**Completed V2.9G-CE comparison on melanoma E.** All nine models were evaluated on the same ten development regions. The continuation rows below average seeds 42 and 43 at update 500. Point average precision (AP) summarizes ranked detections matched within 7.5 µm. F1 balances precision and recall. Count MAE measures how far the count is from the reference per region, regardless of the direction of the error. F1 and count MAE use the same strict score cutoff, **>0.575**.
+
+| Model | Technique | Point AP | F1 | Count MAE | Recorded training time |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Z | Frozen breast detector | 0.6942 | 0.6512 | 2.50 | 15 h 35 m full source history |
+| A mean | Breast-only continuation | 0.7220 | 0.6823 | 3.35 | 15 m 36 s / 14 m 58 s |
+| B mean | Random selection | 0.7096 | 0.6465 | 5.25 | 1 h 04 m 01 s / 1 h 03 m 16 s |
+| C mean | Confidence-density selection | 0.6884 | 0.6388 | 4.00 | 1 h 04 m 04 s / 1 h 04 m 44 s |
+| CE mean | Predicted count-error selection | 0.7118 | 0.6509 | 3.60 | 1 h 04 m 40 s / 1 h 03 m 36 s |
+
+CE improved point AP over C in both seeds. The mean gain of **+0.0235** fell short of the required **+0.030**, despite a paired 95% interval of **[+0.0116, +0.0391]**. CE had lower mean count MAE than B and C. Source-only A had higher mean AP and lower count MAE than CE, and Z had the lowest count MAE. The listed continuation times are logged update sums for seeds 42 / 43. Z was an intermediate checkpoint at update 6,840 in a longer source run. [Full results including precision, recall, FP/mm² and gates](RESULTS.md#v29g-ce-status) · [Exact timing records](results/training-times.csv)
+
+![Mean change in AP and count MAE from using CE, with paired intervals and a reference line for no change](images/ce-melanoma-effects.svg)
+
+<details>
+<summary>Earlier seed-42 V2.9G and half-weight V2.9H comparison</summary>
 
 **Melanoma E development cohort, ten regions of interest (ROIs).** Seed 42 for continuation. All continuation rows use the V2.8 Z start and terminal update 500. Point average precision (AP) summarizes confidence-ranked detection with 7.5 µm matching. F1 balances precision and recall. Count MAE is the average absolute counting error per ROI. F1 and count MAE use scores strictly above 0.575.
 
@@ -39,19 +56,21 @@ Find [precision, recall and false positives per mm²](RESULTS.md#v29g-and-v29h--
 
 ![Melanoma E comparison of ranked point AP, fixed-cutoff F1 and count MAE for Z, A, B, C, B half and C half](images/pilot-ranking.svg)
 
+</details>
+
 ## Research timeline
 
-![Six chapters from the initial baselines and region selection to the prospective CE experiment](images/timeline.svg)
+![Six chapters from the initial baselines and region selection to the completed CE experiment](images/timeline.svg)
 
 ## What we learned
 
-- A regional selector can capture more errors in total and still miss a requirement for gains across individual specimens. V2.3B did.
+- Source error capture and numerical accuracy are different. The final Ridge model captured 110 of 174 breast-source error units and beat both density rules. Its numerical estimates had higher average error than always predicting zero. The earlier V2.3B selector also missed its specimen-consistency requirement.
 - The V3.0 count audit, V3.1 verifier, and V3.2 background correction all failed their scientific advancement gates. Some passed their engineering checks and ran to completion.
 - Better ranking can coexist with worse counts at a fixed cutoff. E has been reused for development, and patient and parent-slide grouping is unresolved. These results describe the evaluated specimens. [Limitations](docs/limitations.md)
 
 ## Current experiment
 
-**V2.9G-CE auxiliary fit and export passed verification.** In the verified snapshot, the breast-only fit completed 5,670 updates in **5 h 57 m 16 s**, and all **18** held-out prediction files passed verification. Ridge fitting, transfer to Z and melanoma adaptation remain unreported in this package. [Current experiment chapter](docs/experiments/06-current-count-error.md)
+**The original frozen Ridge CE experiment is complete.** The breast validation, label-blind melanoma selection, matched detector training and final scoring all finished. Technical scoring passed. Scientific advancement failed. Direct melanoma error capture and predictive transfer are still open questions. A comparison of actual regional error captured by the existing B, C and CE footprints is proposed and unexecuted. [Completed CE chapter](docs/experiments/06-current-count-error.md)
 
 ## Hardware and reproducibility
 

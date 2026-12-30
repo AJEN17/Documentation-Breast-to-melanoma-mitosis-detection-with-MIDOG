@@ -38,8 +38,12 @@ def figure(title, note, panels=1, height=2.8):
     return fig, axes[0]
 
 
-def save(fig, name):
-    fig.savefig(OUT / f"{name}.svg", format="svg", metadata={"Date": None})
+def save(fig, name, *, trim_whitespace=False):
+    path = OUT / f"{name}.svg"
+    fig.savefig(path, format="svg", metadata={"Date": None})
+    if trim_whitespace:
+        lines = path.read_text(encoding="utf-8").splitlines()
+        path.write_text("\n".join(line.rstrip() for line in lines) + "\n", encoding="utf-8")
     plt.close(fig)
 
 
@@ -207,6 +211,51 @@ def chart_compute(times):
                      ["Day 2", "Day 2B additional", "V2.9G A", "CE auxiliary fit", "V2.8 full"])
 
 
+def chart_ce_source_ranking(rows):
+    fig, (ax,) = figure("How much breast count error did each policy capture?",
+                       "Same 484-region budget on 18 breast holdouts · 174 error units in total.", height=4.4)
+    colors = [TEAL if row["policy"] == "Frozen Ridge" else SLATE if row["policy"] == "Label-aware oracle"
+              else BLUE for row in rows]
+    bars(ax, [row["policy"] for row in rows], [float(row["captured_error_units"]) for row in rows],
+         "Captured absolute count-error units", colors, digits=0)
+    random = next(row for row in rows if row["policy"] == "Random selection mean")
+    random_y = rows.index(random)
+    ax.texts[random_y].set_text(f'{float(random["captured_error_units"]):.3f} (1,000-draw mean)')
+    ax.set_xlim(0, 184)
+    ax.set_xticks([0, 40, 80, 120, 160, 174])
+    fig.subplots_adjust(left=.26, bottom=.18, top=.79)
+    fig.text(.06, .045, "The label-aware oracle used the references and gives an upper bound.",
+             color=MUTED, fontsize=9)
+    save(fig, "ce-breast-ranking", trim_whitespace=True)
+
+
+def chart_ce_melanoma_effects(rows):
+    fig, axes = figure("What changed with count-error-guided selection?",
+                       "Two-seed means on ten melanoma E development regions · dots with paired 95% intervals.",
+                       panels=2, height=3.6)
+    controls = ["Z", "A", "B", "C"]
+    labels = ["Frozen Z", "Source-only A", "Random B", "Density C"]
+    means = {(row["comparison"], row["metric"]): row for row in rows if row["seed_or_mean"] == "mean"}
+    panels = [("point_AP", "Difference in point AP (higher is better)", TEAL),
+              ("count_MAE", "Difference in count MAE (lower is better)", BLUE)]
+    for ax, (metric, xlabel, color) in zip(axes, panels, strict=True):
+        for y, control in enumerate(controls):
+            row = means[f"CE-{control}", metric]
+            low, high = (float(row[key]) for key in ("paired_95_low", "paired_95_high"))
+            ax.hlines(y, low, high, color=color, linewidth=1.6)
+            ax.plot(float(row["delta_CE_minus_control"]), y, "o", color=color, markersize=6)
+        ax.set_yticks(range(len(labels)), labels)
+        ax.invert_yaxis()
+        ax.set_xlabel(xlabel)
+        ax.axvline(0, color=SLATE, linestyle="--", linewidth=1)
+        ax.grid(axis="x", color=GRID)
+        ax.xaxis.set_major_locator(MaxNLocator(5))
+    fig.subplots_adjust(left=.17, right=.97, bottom=.23, wspace=.49)
+    fig.text(.06, .05, "Differences are CE minus the comparator. The density AP gain of +0.0235 missed its +0.030 margin.",
+             color=MUTED, fontsize=9)
+    save(fig, "ce-melanoma-effects", trim_whitespace=True)
+
+
 def chart_memory(rows):
     fig, axes = figure("Memory observed in archived source workloads",
                        "Peak MPS driver allocation, converted from measured bytes. Total system memory is a separate quantity.",
@@ -304,14 +353,14 @@ def diagrams():
         ("Density",["Prioritize cells with high masses","of model confidence."]),
         ("Predicted error",["Rank cells by a frozen estimate","of absolute count discrepancy."])], sequential=False)
     controlled_design()
-    card_diagram("ce-workflow","V2.9G-CE prospective sequence",
-                 "Only verified stage receipts may change the documented status.",[
-        ("Auxiliary fit",["Completed on 84 breast ROIs.","Verified 18 holdout exports."]),
-        ("Source selector",["Join authorized labels after export.","Validate and freeze the Ridge fit."]),
-        ("P compatibility",["Check how Z features differ.","Decide whether to deploy."]),
-        ("Commit CE cells",["Rank without melanoma labels.","Match the B/C review area."]),
-        ("Retrain matched arms",["Stage CE and controls per seed.","Hold inference settings fixed."]),
-        ("Score and report",["Seal predictions before labels.","Report source and downstream gates."])])
+    card_diagram("ce-workflow","V2.9G-CE from breast source to melanoma scoring",
+                 "The full experiment completed. The scientific advancement criteria stayed fixed.",[
+        ("Auxiliary breast fit",["Fitted on 84 specimens.","Verified 18 holdout exports."]),
+        ("Source ranking",["Froze the 11-feature Ridge fit.","Source usefulness gate failed."]),
+        ("Label-free replay",["Replayed all 12 Z supports.","Predictive transfer unverified."]),
+        ("Commit CE regions",["Selected 348 regions before review.","Matched the B/C physical area."]),
+        ("Matched training",["Completed the two-seed design.","Used 500 updates per fit."]),
+        ("Score and report",["Scored nine models on the same E set.","Scientific advancement failed."])])
     card_diagram("score-workflow","Training, export and evaluation are separate",
                  "Point AP uses the ranked list. Operating metrics use a named cutoff.",[
         ("Fit",["Train the detector and verify","its selected or terminal state."]),
@@ -325,7 +374,7 @@ def diagrams():
         ("Improved detector",["V2.7 and V2.8","Adopted the reference-aligned Z."]),
         ("Adaptation",["V2.5, V2.6 and V2.9G/H","Compared controls and policies."]),
         ("Later investigations",["V3.0–V3.2, A1, P support","Preserved limited and negative results."]),
-        ("Current CE",["V2.9G-CE · pending downstream","Separately authorized stages."])])
+        ("Completed CE",["V2.9G-CE · nine-model E score","Density AP gain missed the gate."])])
 
 
 if __name__ == "__main__":
@@ -336,5 +385,7 @@ if __name__ == "__main__":
     chart_loss(loss_rows)
     chart_ce_loss(loss_rows)
     chart_compute(read("training-times.csv"))
+    chart_ce_source_ranking(read("ce-source-ranking.csv"))
+    chart_ce_melanoma_effects(read("ce-contrasts.csv"))
     chart_memory(read("resources.csv"))
     diagrams()

@@ -1,0 +1,4 @@
+method,source_cohort,folds,cell_pooled_MAE,specimen_equal_MAE,fold_MAE_min,fold_MAE_max,source_id
+Frozen 11-feature Ridge,auxiliary breast holdouts,18,0.122941,0.128271,0.026105,0.298475,ce_source_validation
+Constant zero,auxiliary breast holdouts,18,0.076720,0.081117,0,0.277778,ce_source_validation
+Operating-density Ridge,auxiliary breast holdouts,18,0.138529,0.142556,0.069661,0.324806,ce_source_validation

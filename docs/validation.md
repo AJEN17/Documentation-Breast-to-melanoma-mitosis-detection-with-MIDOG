@@ -6,17 +6,17 @@
 
 | Check | Result |
 | --- | --- |
-| Experiment coverage | Six chapters cover the historical experiment families, including negative results, interrupted runs, technical checks and deferred work. The CE fit and export entry comes from the earlier verified completion snapshot. |
-| Scientific records | Checked 2,510 aggregate observations, 422 populated metrics across 42 model/cohort rows, and 275 retrospective threshold rows. Verified the six headline comparison rows. The early V2.4/V2.5 operating FP densities use the exact V2.6B anchor replay. |
-| Time and resource records | Checked 121 records including measured, estimated, unavailable and inapplicable timings. The archive preserves 306 training-loss windows and five memory measurements. Technical runs and calibration have their own labels. |
-| Readability and rendering | Verified the Markdown links and headings, rendered all 17 charts and eight diagrams, and checked the README in a local browser at 400 px and 1,024 px. Tables can scroll within a narrow page. The hosted GitHub view can be checked after upload. |
-| Image rights and fidelity | Confirmed the published figure’s CC BY 4.0 terms, figure credit and source JPEG. Both cropped PNGs match the decoded original pixels. [Image credits](../images/ATTRIBUTION.md) |
-| Reproducibility | The included CPU demo reproduces its expected results from invented inputs. Charts regenerate from the included aggregate files. |
-| Release contents | The package contains summaries, documents, visuals and portable scripts. The inventory excludes raw data, labels, credentials, model predictions, weights and experiment work directories. |
+| Experiment coverage | Six chapters preserve the historical experiments, negative results, interrupted runs and deferred work. The CE chapter now runs from the auxiliary fit through the final nine-model evaluation. |
+| Scientific records | Preserved 2,510 historical aggregate observations, 42 model/cohort rows and 275 retrospective threshold rows. The CE checks cover all nine model scores, four seed means, 120 paired contrasts, 30 gate rows, eight source ranking policies and three source regression rows. The archived V2.9G control scores agree with the four corresponding CE panel rows. |
+| Time and resource records | Checked 126 timing records covering measured, estimated, unavailable and inapplicable timings. The five accepted CE/control fits each include 500 updates. The archive preserves 306 training-loss windows and five historical memory observations. |
+| Links and figures | Verified relative Markdown links, headings and the 30 referenced visual assets. Regenerated the aggregate figures from CSVs. Reviewed local mobile-width and desktop-width renderings of the README and the final results table, and the two new plots and two changed diagrams. |
+| Image rights and fidelity | The paper figure and its two attributed crops retain their recorded hashes and CC BY 4.0 terms. The CE update adds no study imagery. [Image credits](../images/ATTRIBUTION.md) |
+| Reproducibility | The included CPU demo reproduces its expected results from invented inputs. Reported count and detector values are tied to the [aggregate provenance map](../results/provenance.json). |
+| Release contents | The update adds documentation and cohort-level aggregates. The staged paths and contents were checked for raw data, protected references, annotations, candidate records, credentials, weights and private execution material. |
 
 ## Evidence and release limits
 
-- The melanoma E comparisons are development evidence. Patient and parent-slide relationships remain unresolved. Precise timings, checkpoint hashes, and other measurements are missing for some historical runs.
-- Individual specimen records, raw predictions and detailed private diagnostics remain in the research archive. The figure credits cover the published example and the two crops. They do not cover project detection overlays or individually labeled lookalikes.
-- The CE entry records the completed auxiliary breast fit and image-only export. Held-out accuracy, Ridge usefulness, transfer to Z and downstream melanoma effects remain unreported.
-- Before public release, confirm the author credits, visibility, and the license for original project material. The microscopy credits document their separate license. [Release scope](publishing.md)
+- All E results describe a development-exposed cohort. Patient and parent-slide relationships, predictive transfer and direct melanoma regional error capture remain unresolved. The study did not perform independent external validation.
+- Source Gate B passed, source Gate C failed, and CE failed the overall advancement screen. Technical scoring passed. Any interpretation of the positive density comparison must retain the +0.030 advancement margin.
+- Some older checkpoint hashes and exact timings are unavailable. Scientific reruns require the owner-held datasets, reference scope, code and checkpoint inputs. The demo and figure regeneration use public files.
+- The original project text and scripts have no selected repository-wide license. The published microscopy images have their own license and credits. [Release scope](publishing.md)

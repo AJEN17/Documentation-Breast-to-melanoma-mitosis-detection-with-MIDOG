@@ -1,0 +1,9 @@
+policy,captured_error_units,available_error_units,captured_pct,reviewed_regions,reviewed_area_mm2,error_cell_precision_at_budget,error_cell_recall_at_budget,paired_gain_vs_ridge_units,paired_gain_95_low,paired_gain_95_high,wins_vs_ridge,ties_vs_ridge,losses_vs_ridge,random_draw_units_95_low,random_draw_units_95_high,source_id,source_pointer
+Frozen Ridge,110,174,63.2183908045977,484,7.0581690032116775,0.21487603305785125,0.6190476190476191,,,,,,,,,ce_breast_ranking,/ranking/ridge
+Logistic,105,174,60.3448275862069,484,7.0581690032116775,0.20454545454545456,0.5892857142857143,-5,-10.0,-1.0,0,12,4,,,ce_breast_ranking,/ranking/logistic
+Pairwise,104,174,59.770114942528735,484,7.0581690032116775,0.2024793388429752,0.5833333333333334,-6,-12.0,-1.0,0,12,4,,,ce_breast_ranking,/ranking/pairwise
+Rank fusion,102,174,58.62068965517241,484,7.0581690032116775,0.20041322314049587,0.5773809523809523,-8,-17.0,1.0,1,9,6,,,ce_breast_ranking,/ranking/rank_fusion
+Retained-score density,96,174,55.172413793103445,484,7.0581690032116775,0.1859504132231405,0.5357142857142857,,,,,,,,,ce_breast_ranking,/ranking/score_mass
+Operating-count density,68,174,39.08045977011494,484,7.0581690032116775,0.13636363636363635,0.39285714285714285,,,,,,,,,ce_breast_ranking,/ranking/operating_density
+Random selection mean,37.151,174,21.351149425287357,484,7.0581690032116775,0.07412603305785125,0.21355357142857145,,,,,,,27.975,47.0,ce_breast_ranking,/random
+Label-aware oracle,169,174,97.1264367816092,484,7.0581690032116775,0.3367768595041322,0.9702380952380952,,,,,,,,,ce_breast_ranking,/ranking/oracle

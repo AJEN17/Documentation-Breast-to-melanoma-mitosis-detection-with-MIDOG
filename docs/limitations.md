@@ -23,6 +23,10 @@
 | V2.9H produced a mixed interaction | The half-weight density contrast was positive mainly because random worsened. The density arm stayed below source-only A. |
 | V3.0, V3.1 and V3.2 failed advancement | Each intervention has its original paired comparison and gate. Failure of a tested configuration does not generalize to every future method. |
 | A1 and P-only support gate stopped short of detector efficacy | A1 supplied synthetic feasibility evidence. The real P gate found insufficient support for one specific reranker. |
-| V2.9I and V2.9G-CE | Replication and downstream CE outcomes remain unreported in this snapshot. |
+| V2.9I replication | The separate replication plan remains without a verified completed evaluation. The later V2.9G-CE experiment has its own matched seed-43 controls. |
+| V2.9G-CE source regression | Source Gate C failed. Ridge captured more breast error units than the density baselines, and numerical MAE was higher than predicting zero. |
+| V2.9G-CE downstream advancement | Technical scoring passed. CE improved AP versus density in both seeds, yet the mean difference missed the advancement margin. CE also missed its AP margins against random and source-only continuation. |
+
+Neither the downstream comparisons nor the label-free compatibility check measured the relationship between predicted and reference-defined count errors on melanoma. Direct B/C/CE error capture, breast retention for the new CE fits, and independent external validation are untested. [CE questions and next proposed analysis](experiments/06-current-count-error.md#proposed-next-question)
 
 The archive is research evidence about detection and counting under the tested protocols. It does not establish clinical utility.

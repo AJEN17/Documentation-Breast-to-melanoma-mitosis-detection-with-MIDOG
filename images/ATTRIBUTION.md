@@ -17,10 +17,10 @@ The README displays two crops from the original JPEG. Crop coordinates below are
 | [Breast carcinoma](midogpp-breast-example.png) | Top row, tile 1 | (1, 1, 361, 361) | `1215a61e11fcc2493b95fef5eb994fc57fd66ad4ebe8c5b54b4da31cf14d14ed` |
 | [Melanoma](midogpp-melanoma-example.png) | Bottom row, tile 3 | (766, 432, 1126, 792) | `bf300a0a437e301e28fda4962eec1ca81fa4cdf68fd07a0e84486faae75727c3` |
 
-Project detection overlays and individually identified lookalikes require evidence and release clearance. The candidate uses published illustrations of tissue and mitotic-figure candidates.
+Project detection overlays and individually identified lookalikes require evidence and release clearance. The repository uses published illustrations of tissue and mitotic-figure candidates.
 
 ## Original project figures
 
-The data charts and vector workflows were generated for this candidate. They have no embedded specimen imagery or third-party graphical assets. The chart data come from the included aggregate tables and verified historical step summaries. [Figure generation script](../scripts/make_figures.py) · [Metric provenance](../results/provenance.json)
+The data charts and vector workflows were generated for this documentation. The CE update adds two aggregate plots and updates two diagrams. It reuses the credited published tissue images. They have no embedded specimen imagery or third-party graphical assets. The chart data come from the included aggregate tables and verified historical step summaries. [Figure generation script](../scripts/make_figures.py) · [Metric provenance](../results/provenance.json)
 
 **Integrity record.** Extracted JPEG SHA-256 `5f0f65a6021fdaf1083be04ebc6083439445cde86c1ba3649b22d320d76f2bfd`. Publisher PDF copy SHA-256 `4c81c0c317dd69cfee65be4ab6b86b7e29ca7ace16a4df81b785653068db700d`. The corresponding JATS figure label is Fig. 1. The PDF graphic was extracted unchanged.
