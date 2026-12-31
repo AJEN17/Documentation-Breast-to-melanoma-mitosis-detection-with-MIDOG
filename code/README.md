@@ -1,8 +1,10 @@
-# Code behind the main results
+# Training code and results
 
 [Project overview](../README.md) · [Final CE results](../RESULTS.md#v29g-ce-status) · [Experiment history](../EXPERIMENTS.md)
 
-This folder contains the core Python used in the V2.8 detector and the V2.9G-CE experiment. Start here if you want to see how a candidate becomes a mitosis prediction, how a region gets its count-error score, or how the final scores and decisions were calculated.
+**Want to train the detector?** Start with the [training guide](TRAINING.md) and [train.py](train.py). You can run the original breast training recipe, the auxiliary breast fit, or a matched V2.9G continuation. The guide includes a small run you can try with invented images.
+
+The rest of this folder contains the code for evaluating a trained model and checking the final experimental results.
 
 ## Run a small example
 
@@ -16,7 +18,7 @@ python code/demo.py
 (cd code && python -m unittest discover -s tests -v)
 ```
 
-The example fits the region selector on four invented source specimens, compares the source ranking rules, then scores a toy nine-model panel. One toy detector gets the count right while both missing a mitosis and adding a false detection. This is the same reason the study reports point AP and count error separately. The full-model CPU test is skipped with the basic requirements. To also test the RetinaNet forward pass, the image-only emitter and one optimizer update, use the detector dependencies and rerun the tests.
+The example fits the region selector on four invented source specimens, compares the source ranking rules, then scores a toy nine-model panel. One toy detector gets the count right while both missing a mitosis and adding a false detection. This is the same reason the study reports point AP and count error separately. The full-model CPU tests are skipped with the basic requirements. Use the detector dependencies to test the emitter and run short source and adaptation fits.
 
 ```sh
 python -m pip install -r code/requirements-detector.txt
@@ -27,6 +29,7 @@ python -m pip install -r code/requirements-detector.txt
 
 | What you want to trace | Where to look |
 | --- | --- |
+| Train V2.8, the auxiliary detector, or an A/B/C/CE continuation | [train.py](train.py), [training.py](midog_ce/training.py) and [training guide](TRAINING.md) |
 | V2.8 RetinaNet, anchors, losses, Adam and learning-rate schedule | [detector.py](midog_ce/detector.py) and [source crops](midog_ce/crops.py) |
 | Image tiling, local box suppression and whole-image candidate merging | [inference.py](midog_ce/inference.py) and [postprocess.py](midog_ce/postprocess.py) |
 | How random B, density C and CE chose regions under equal area | [B/C selection](midog_ce/acquisition.py) and [Ridge features, clipping and selection](midog_ce/selector.py) |

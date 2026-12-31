@@ -2,7 +2,7 @@
 
 We studied whether a detector trained on breast tissue could find and count mitotic figures in melanoma. We compared ordinary continued training with methods that select a small, equal area of melanoma tissue for review. The completed count-error experiment tested whether reviewing regions where a breast-trained model expected its counts to be wrong would improve melanoma detection. It improved ranked detection over density selection in both training seeds, with a mean gain below the required margin.
 
-[Main results](#main-results) · [Experiment chapters](EXPERIMENTS.md) · [Completed CE experiment](#current-experiment) · [Research code](code/README.md) · [Reproducibility](docs/reproducibility.md)
+[Main results](#main-results) · [Experiment chapters](EXPERIMENTS.md) · [Completed CE experiment](#current-experiment) · [Train the detector](code/TRAINING.md) · [Research code](code/README.md) · [Reproducibility](docs/reproducibility.md)
 
 | Breast carcinoma · training domain | Melanoma · transfer domain |
 | --- | --- |
@@ -74,7 +74,7 @@ Find [precision, recall and false positives per mm²](RESULTS.md#v29g-and-v29h--
 
 ## Hardware and reproducibility
 
-Historical training ran on a MacBook Air M4 with 16 GiB unified memory using PyTorch MPS. Measures in this repository distinguish a whole run, a timed stage and a sum of logged steps. The [research code](code/README.md) includes the detector, region selectors and final point scorer. The included examples and tests use invented data and run on CPU.
+Historical training ran on a MacBook Air M4 with 16 GiB unified memory using PyTorch MPS. Measures in this repository distinguish a whole run, a timed stage and a sum of logged steps. Use the [training guide](code/TRAINING.md) to run the breast-training or melanoma-adaptation recipes. The [research code](code/README.md) also includes region selection and the final point scorer. You can try the trainer on invented data before supplying your own authorized inputs.
 
 [Results](RESULTS.md) · [Experiments](EXPERIMENTS.md) · [Dataset](docs/dataset.md) · [Methods](docs/methods.md) · [Evaluation](docs/evaluation.md) · [Reproduce the figures and demo](docs/reproducibility.md) · [GitHub upload guide](GITHUB_UPLOAD_GUIDE.md)
 

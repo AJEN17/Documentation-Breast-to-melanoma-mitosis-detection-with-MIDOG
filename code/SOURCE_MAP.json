@@ -138,5 +138,45 @@
       }
     ],
     "public_changes": "Extracted only the final point endpoints from the historical scorer. No grid, box mAP, input authentication, archived replay or hard-coded study outcomes. Added public panel and geometry checks. Published metrics, contrasts and gates use the historical formulas."
+  },
+  "initializer.py": {
+    "sources": [
+      {
+        "file": "v2_8_reference/initializer.py",
+        "sha256": "922850683c0ea8bb195fb95539093ee65f26634d09eec4465d28a75816f407cf",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Copied byte for byte. The loader accepts only the exact pinned public initializer."
+  },
+  "training.py": {
+    "sources": [
+      {
+        "file": "v2_8_reference/runner.py",
+        "sha256": "5234bbbb901c5cf3b2c7996b20de7db5a2e4e1c69e97b0046f40e2eb0e7fc312",
+        "matched_archived_manifest": true
+      },
+      {
+        "file": "v2_9g_count_error_full/stage2/pipeline.py",
+        "sha256": "5b07fcfc0148bc0352914ef4383cca45c357cbe7fb860f863b0be58d647d02e3",
+        "matched_archived_manifest": true
+      },
+      {
+        "file": "v2_9g/launch.py",
+        "sha256": "3a924885136695cd8f0e6a5b77b6f789cff69ed418ba85929058f5a782412788",
+        "matched_archived_manifest": true
+      },
+      {
+        "file": "v2_9g/pilot.py",
+        "sha256": "104664eece5d4a18599054e2b7207f6a72a5b28e69ade5ed5d64a80065aafcf6",
+        "matched_archived_manifest": true
+      },
+      {
+        "file": "v2_9g_count_error_full/ridge_ce_training_v1/train.py",
+        "sha256": "80f1eb15dc3d6bb20287d098b4f9a0367ed6886c969760c6f9123e0c7baee847",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Portable orchestration around the original updates and target crop seeds. Explicit input manifest and atomic checkpoints replace machine-specific launch, checkpoint recovery and data custody. Source calibration uses point AP for selection and logs it without the other archived diagnostics."
   }
 }

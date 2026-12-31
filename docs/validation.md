@@ -16,7 +16,7 @@
 
 ## Research code checks
 
-The [public code](../code/README.md) was tested on CPU with invented specimens. The checks cover source grouping, tie handling, candidate suppression, physical point matching, the strict score cutoff, paired intervals, target masks and one detector optimizer update. The public scorer also reproduced the archived numerical scorer’s outputs on two synthetic panels. The gate test reproduces all 27 mean and per-seed melanoma advancement decisions from the published aggregate scores. Scientific training, assessment inputs and checkpoint replay remain separate.
+The [public code](../code/README.md) was tested on CPU with invented specimens. The checks cover source grouping, tie handling, candidate suppression, physical point matching, the strict score cutoff, paired intervals, target masks one detector optimizer update, and short source and adaptation fits with checkpoint output. The public scorer also reproduced the archived numerical scorer’s outputs on two synthetic panels. The gate test reproduces all 27 mean and per-seed melanoma advancement decisions from the published aggregate scores. Scientific training, assessment inputs and checkpoint replay remain separate.
 
 ## Evidence and release limits
 

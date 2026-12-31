@@ -220,7 +220,7 @@ A1 examined optimizer differences on invented fixtures. The measured difference 
 
 **Complete. Technical scoring PASS. Scientific advancement FAIL.** The final evaluation scored nine models on the same ten melanoma E development specimens. The scoring operation first reproduced archived Z, A42, B42 and C42 scores exactly. Source Gate B remains PASS and source Gate C remains FAIL.
 
-[Detailed experiment chapter](docs/experiments/06-current-count-error.md) · [Code behind these results](code/README.md#find-the-code-for-a-result) · [Full-precision score CSV](results/ce-scores.csv) · [Paired contrasts CSV](results/ce-contrasts.csv) · [Frozen gates CSV](results/ce-gates.csv)
+[Detailed experiment chapter](docs/experiments/06-current-count-error.md) · [Code behind these results](code/README.md#find-the-code-for-a-result) · [Train the detector](code/TRAINING.md) · [Full-precision score CSV](results/ce-scores.csv) · [Paired contrasts CSV](results/ce-contrasts.csv) · [Frozen gates CSV](results/ce-gates.csv)
 
 ### Final melanoma E scores
 

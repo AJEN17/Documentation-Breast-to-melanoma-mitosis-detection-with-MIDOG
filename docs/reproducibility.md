@@ -21,7 +21,7 @@ For source provenance, locate the digest and archive pointer in [provenance.json
 
 ## Run the research code
 
-The [code guide](../code/README.md) shows how to run the detector, selector and scorer checks on invented inputs. It also maps the main files to the published result tables. The verified public package includes the core methods. The exact training runs still require the owner-held study inputs and execution packages.
+The [training guide](../code/TRAINING.md) shows how to fit the detector and save a checkpoint. The [code guide](../code/README.md) also shows how to run selector and scorer checks on invented inputs. It also maps the main files to the published result tables. The verified public package includes the core methods. The exact training runs still require the owner-held study inputs and execution packages.
 
 ## Trace the completed CE results
 
