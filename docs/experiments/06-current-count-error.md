@@ -1,6 +1,6 @@
 # 6. Completed count-error experiment
 
-[Experiment index](../../EXPERIMENTS.md) · [Final melanoma scores and gates](../../RESULTS.md#v29g-ce-status) · [Evidence identifiers](../../results/provenance.json)
+[Experiment index](../../EXPERIMENTS.md) · [Final melanoma scores and gates](../../RESULTS.md#v29g-ce-status) · [Evidence identifiers](../../results/provenance.json) · [Code behind this experiment](../../code/README.md)
 
 **V2.9G-CE completed. Technical scoring passed. The scientific advancement gate failed.** The frozen count-error policy improved point AP over density selection in both training seeds. The mean gain was +0.0235, below the required +0.030. Its mean count error was lower than random and density selection and higher than ordinary breast-only continuation and frozen Z.
 

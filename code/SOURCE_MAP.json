@@ -1,0 +1,142 @@
+{
+  "selector.py": {
+    "sources": [
+      {
+        "file": "v2_9g_count_error_full/selector.py",
+        "sha256": "7709c4e0c11edc78be3724115f42cf6b828bfb292b2772b951a91adbf50d8918",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Copied byte for byte."
+  },
+  "source_comparison.py": {
+    "sources": [
+      {
+        "file": "v2_9g_count_error_full/source_ranking_comparison_v1/compare.py",
+        "sha256": "3c845c51fee1955a7ba5c5b83bc44f9911f574ba28079980607a3a4ac2bc0c2e",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Package-relative imports only."
+  },
+  "detector.py": {
+    "sources": [
+      {
+        "file": "v2_8_reference/detector.py",
+        "sha256": "76a0f2bfc986472edda62adfcc4bf75e438429db1d8d1fef9083e376664ba513",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Replaced the historical initializer-file reader with an explicit in-memory state dict. Architecture, losses, anchors and optimizer are unchanged."
+  },
+  "crops.py": {
+    "sources": [
+      {
+        "file": "v2_8_reference/data.py",
+        "sha256": "703bfe688909e3b413e26c4fa38d31bc0af12f7b15828112dece6c01910e0013",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Copied byte for byte."
+  },
+  "_evalutils_scorers.py": {
+    "sources": [
+      {
+        "file": "reference/scorers_0_3_1.py",
+        "sha256": "c0e07a16c4fce65ccf8564cfd9d92feeb3d627dce33fb02a1e0fa9d096ece5c7",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Copied byte for byte."
+  },
+  "point_metrics.py": {
+    "sources": [
+      {
+        "file": "midog/evaluation.py",
+        "sha256": "3175d0ac43b3dee5d0ccceb9f2ada88c593e3937aad2ab0d54e89de93944a6ac",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Load the same vendored evalutils 0.3.1 scorer through the public package."
+  },
+  "postprocess.py": {
+    "sources": [
+      {
+        "file": "v2_8_reference/evaluate.py",
+        "sha256": "0a1c27bf940db0e78a982c018f7fbc678c70d936ba420a52305c366e3a2d36ae",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Extracted without changes to the function."
+  },
+  "ranked_ap.py": {
+    "sources": [
+      {
+        "file": "midog/ap_metrics.py",
+        "sha256": "9d7041d8a2616871617c3bfe88e32998f74d795c36b0cff0839c1ecf44532aed",
+        "matched_archived_manifest": true
+      },
+      {
+        "file": "scripts/v24a_ap_bootstrap.py",
+        "sha256": "08efc06d7ffc522ded7eb0b438977d65b2c72eb2282256115a39980a69adf8b7",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Extracted point AP and bootstrap helpers. Box mAP is outside the final CE endpoint."
+  },
+  "inference.py": {
+    "sources": [
+      {
+        "file": "v2_8_reference/evaluate.py",
+        "sha256": "0a1c27bf940db0e78a982c018f7fbc678c70d936ba420a52305c366e3a2d36ae",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Extracted without changes to the emitter. The caller supplies image, weights and normalization."
+  },
+  "source_validation.py": {
+    "sources": [
+      {
+        "file": "v2_9g_count_error_full/stage2/science.py",
+        "sha256": "cc4129955d3cddce7931288278fe4250025f0894c953b710f64ca2b85a509a5f",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Extracted pure source validation. No study data reader or execution wrapper."
+  },
+  "acquisition.py": {
+    "sources": [
+      {
+        "file": "v2_9g/pilot.py",
+        "sha256": "104664eece5d4a18599054e2b7207f6a72a5b28e69ade5ed5d64a80065aafcf6",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Extracted the B/C algorithms. Use selector.select for CE ranking and the same area rule."
+  },
+  "adaptation.py": {
+    "sources": [
+      {
+        "file": "v2_9g/pilot.py",
+        "sha256": "104664eece5d4a18599054e2b7207f6a72a5b28e69ade5ed5d64a80065aafcf6",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Extracted the partial-label assignment, target loss and optimizer update. Batches are passed in by the caller."
+  },
+  "scoring.py": {
+    "sources": [
+      {
+        "file": "v2_8d_readiness/assessment.py",
+        "sha256": "35a432e3c66c7f5b98a7c492f572995d75dc62eea9ab4ecf976c933a62c42420",
+        "matched_archived_manifest": true
+      },
+      {
+        "file": "v2_9g_count_error_full/ridge_ce_e_score_v1/science.py",
+        "sha256": "58f5b67a284ebd0ca4bd92375d8a34a5f16a28e879b57101be85b38636f2408c",
+        "matched_archived_manifest": true
+      }
+    ],
+    "public_changes": "Extracted only the final point endpoints from the historical scorer. No grid, box mAP, input authentication, archived replay or hard-coded study outcomes. Added public panel and geometry checks. Published metrics, contrasts and gates use the historical formulas."
+  }
+}

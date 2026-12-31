@@ -19,6 +19,10 @@ The demo runs on CPU using two invented references and two prediction sets. It i
 
 For source provenance, locate the digest and archive pointer in [provenance.json](../results/provenance.json). The underlying owner-held result archives and scientific checkpoints were intentionally omitted. The source field in the public dataset identifies that evidence. You can reproduce the public figures from the included tables. Full scientific execution requires matching data and checkpoint identities, owner-authorized data access, the frozen code, stage-specific receipts, and the correct runtime. The public demo and figures run without any owner credentials.
 
+## Run the research code
+
+The [code guide](../code/README.md) shows how to run the detector, selector and scorer checks on invented inputs. It also maps the main files to the published result tables. The verified public package includes the core methods. The exact training runs still require the owner-held study inputs and execution packages.
+
 ## Trace the completed CE results
 
 The original run order was auxiliary fit and export → source validation and all-18 Ridge refit → archived Z feature replay → frozen CE commitment → scoped supervision → matched detector fits → sealed E exports → scoring. The [CE chapter](experiments/06-current-count-error.md) records the exact feature definitions, spatial rules and train/holdout design. The [evaluation guide](evaluation.md) defines the scorer and paired analysis. The public files are projections of cohort aggregates. The original scoped execution packages, private inputs and exact replay code remain in the project archive.

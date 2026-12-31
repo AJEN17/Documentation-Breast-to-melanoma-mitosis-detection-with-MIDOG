@@ -14,6 +14,10 @@
 | Reproducibility | The included CPU demo reproduces its expected results from invented inputs. Reported count and detector values are tied to the [aggregate provenance map](../results/provenance.json). |
 | Release contents | The update adds documentation and cohort-level aggregates. The staged paths and contents were checked for raw data, protected references, annotations, candidate records, credentials, weights and private execution material. |
 
+## Research code checks
+
+The [public code](../code/README.md) was tested on CPU with invented specimens. The checks cover source grouping, tie handling, candidate suppression, physical point matching, the strict score cutoff, paired intervals, target masks and one detector optimizer update. The public scorer also reproduced the archived numerical scorer’s outputs on two synthetic panels. The gate test reproduces all 27 mean and per-seed melanoma advancement decisions from the published aggregate scores. Scientific training, assessment inputs and checkpoint replay remain separate.
+
 ## Evidence and release limits
 
 - All E results describe a development-exposed cohort. Patient and parent-slide relationships, predictive transfer and direct melanoma regional error capture remain unresolved. The study did not perform independent external validation.
